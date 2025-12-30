@@ -1,0 +1,26 @@
+﻿Analyzing lib...                                                
+
+   info - The private field _cart could be 'final' - lib\screens\transaction_screen.dart:23:20 - prefer_final_fields
+  error - The operator '+' isn't defined for the type 'FutureOr<double>' - lib\services\transaction_service.dart:110:51 - undefined_operator
+
+flutter : 2 issues 
+found. (ran in 2.4s)
+At line:1 char:1
++ flutter analyze 
+lib 2>&1 | Out-File 
+-FilePath 
+analyze_output.txt 
+-Enc ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (2 issue   
+ s found. (ran in    
+ 2.4s):String) [    
+], RemoteExcepti    
+on
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
